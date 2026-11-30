@@ -658,7 +658,13 @@ def job_rows(ans):
     for t in sorted(set(tasks) | set(jobs or {})):
         name = "job " + t
         if jobs is None:
-            rows.append((name, "UNKNOWN", raw))
+            # No scheduler to ask on this OS. A job the setup chose to
+            # run by hand is still hand-run; only a job meant to be
+            # registered is genuinely unknown.
+            if hand:
+                rows.append((name, "PASS", "run by hand, as chosen at setup"))
+            else:
+                rows.append((name, "UNKNOWN", raw))
             continue
         j = jobs.get(t)
         if not j:
