@@ -175,19 +175,14 @@ documented in the installer itself; print them with:
 ### Settled by looking, in both modes
 
 - **Account slot size** (`account_slot_chars`): how much text their AI
-  tool's account-level rules hold. Use the tested value below for their
-  tool and say which you used; look it up only for a tool not listed, and
-  record 0 if the tool has no such place. The installer decides what fits
-  there and puts the rest in the workspace rules file.
-
-  | Tool | Where account rules go | Size to record |
-  |---|---|---|
-  | Claude (desktop app, browser) | Settings, personal preferences box | 6000 (no published limit; 6,000+ in use as of 2026-09-30) |
-  | ChatGPT, paid plans | Settings, Personalization, custom instructions | 5000 (OpenAI, 2026-07-15) |
-  | ChatGPT, Free and Go | same | 1500 |
-  | Codex (app or CLI) | the file `~/.codex/AGENTS.md`, no settings box | 100000 (a file; no practical limit) |
-  | Claude Code alone | the file `~/.claude/CLAUDE.md` | 100000 |
-  | Microsoft Copilot agent | agent instructions | 8000 (Microsoft docs, 2026-09-30) |
+  tool's account-level rules hold. Work it out for yourself, for the tool
+  you are: look up your own service's current limit for its account-level
+  instructions, in its own docs or settings, and say which value you used
+  and where you found it. If your tool keeps its account rules in a file
+  rather than a settings box, there is no practical limit: record 100000.
+  If the tool has no such place at all, record 0. The installer decides
+  what fits there and puts the rest in the workspace rules file. Never
+  take a size from memory or from an older install; the limits change.
 
 - **Time zone.** The installer reads the computer's zone itself; show it
   to them as a named zone and ask them to confirm. If it is wrong, they
