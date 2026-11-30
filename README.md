@@ -1,5 +1,7 @@
 # Fieldbook OS
 
+[![CI](https://github.com/NullHypocrisy/fieldbook-os/actions/workflows/ci.yml/badge.svg)](https://github.com/NullHypocrisy/fieldbook-os/actions/workflows/ci.yml)
+
 **An agentic OS you set up with one prompt.**
 
 Fieldbook OS turns an AI assistant into one that remembers, keeps track of
